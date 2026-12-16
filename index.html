@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرئيسية | سومر سينما</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="p8.jpg" alt="شعار سومر سينما"><span>سومر سينما</span></a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="main-nav">القائمة ☰</button>
+    <nav id="main-nav" aria-label="القائمة الرئيسية"><ul><li><a href="index.html" class="active">الرئيسية</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html">اتصل بنا</a></li></ul></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>أهلاً بكم في سومر سينما</h1>
+      <p>أحدث الأفلام وأفضل تجربة مشاهدة. شاهد مواعيد العروض اليوم.</p>
+      <a class="btn" href="#now-showing">شاهد الأفلام</a>
+    </section>
+
+    <section id="now-showing">
+      <h2>الأفلام المعروضة الآن</h2>
+      <div class="movies">
+      <article class="card">
+        <img src="p7.jpg" alt="ملصق فيلم حدوتة للممثل أحمد حلمي">
+        <h3>حدوتة</h3>
+        <p>دراما كوميدي | 120 دقيقة | التصنيف: عام</p>
+        <ul class="times"><li>10:45 AM</li><li>1:15 PM</li><li>4:00 PM</li><li>6:30 PM</li><li>9:15 PM</li></ul>
+      </article>
+      <article class="card">
+        <img src="p6.jpg" alt="ملصق فيلم المحقق كونان وهو طفل واقف عند باب مضيء في قاعة مظلمة">
+        <h3>Detective Conan</h3>
+        <p>رسوم متحركة | 98 دقيقة | التصنيف: PG</p>
+        <ul class="times"><li>11:15 AM</li><li>4:15 PM</li><li>9:30 PM</li></ul>
+      </article>
+      <article class="card">
+        <img src="p4.jpg" alt="ملصق فيلم Bury the Devil بخلفية حمراء ويد مخيفة">
+        <h3>Bury the Devil</h3>
+        <p>رعب | 95 دقيقة | التصنيف: R</p>
+        <ul class="times"><li>11:00 AM</li><li>3:45 PM</li><li>8:30 PM</li></ul>
+      </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>جدول العروض</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>الفيلم</th><th>النوع</th><th>المدة</th><th>عدد العروض</th></tr></thead>
+          <tbody>
+            <tr><td>حدوتة</td><td>دراما كوميدي</td><td>120 دقيقة</td><td>5</td></tr>
+            <tr><td>Detective Conan</td><td>رسوم متحركة</td><td>98 دقيقة</td><td>3</td></tr>
+            <tr><td>Bury the Devil</td><td>رعب</td><td>95 دقيقة</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer><p>© 2026 سومر سينما - جميع الحقوق محفوظة</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

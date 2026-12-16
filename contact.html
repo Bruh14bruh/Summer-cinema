@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اتصل بنا | سومر سينما</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="p8.jpg" alt="شعار سومر سينما"><span>سومر سينما</span></a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="main-nav">القائمة ☰</button>
+    <nav id="main-nav" aria-label="القائمة الرئيسية"><ul><li><a href="index.html">الرئيسية</a></li><li><a href="about.html">من نحن</a></li><li><a href="contact.html" class="active">اتصل بنا</a></li></ul></nav>
+  </header>
+  <main>
+    <h1>اتصل بنا</h1>
+    <section>
+      <h2>معلومات التواصل</h2>
+      <p>العنوان: [    باب الحسينbdc mall]</p>
+      <p>الهاتف: [07700000086]</p>
+    </section>
+    <section>
+      <h2>أرسل لنا رسالة</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">الاسم</label>
+        <input type="text" id="name" name="name">
+        <span class="error" id="name-error"></span>
+
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email">
+        <span class="error" id="email-error"></span>
+
+        <label for="subject">الموضوع</label>
+        <input type="text" id="subject" name="subject">
+        <span class="error" id="subject-error"></span>
+
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <span class="error" id="message-error"></span>
+
+        <button type="submit" class="btn">إرسال</button>
+        <p id="form-msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>© 2026 سومر سينما - جميع الحقوق محفوظة</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
