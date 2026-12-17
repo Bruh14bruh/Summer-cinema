@@ -51,7 +51,11 @@ h2 { color: var(--gold); margin-bottom: 15px; }
 
 /* ===== 6. Movie cards (CSS grid) ===== */
 .movies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.card { background: var(--red); border-radius: 12px; overflow: hidden; padding-bottom: 15px; }
+.card { background: var(--red); border-radius: 12px; overflow: hidden; padding-bottom: 15px; transition: transform .3s ease , box-shadow .3s ease; }
+.card:hover { transform : translateY(-8px) scale(1.03);
+             box-shadow: 0 12px 28px rgba(0, 0, 0, .5),
+             0 0 18px rgba(255, 210, 0, .35); 
+            }
 .card h3 { padding: 10px 15px 0; }
 .card p { padding: 0 15px; }
 .times { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 15px 0; }
@@ -79,11 +83,16 @@ input, textarea { width: 100%; padding: 10px; border-radius: 6px; border: 0; fon
 footer { background: var(--red); text-align: center; padding: 15px; }
 
 /* ===== 11. Responsive (media query) ===== */
-@media (max-width: 768px) {
+@media (max-width: 768px ; prefers-reduced-motion:reduce) {
+
   .movies { grid-template-columns: 1fr; }   /* 1 card per row on phone */
   .about { flex-direction: column; }
   #menu-btn { display: block; }
   nav { width: 100%; display: none; }       /* menu hidden until button pressed */
   nav.open { display: block; }
   nav ul { flex-direction: column; gap: 5px; margin-top: 10px; }
+  @media(prefers-reduced-motion:reduce){
+      .card{transition: none;}
+  .card:hover{transform:none;}
+  }
 }
